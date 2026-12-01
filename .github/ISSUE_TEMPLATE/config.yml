@@ -1,0 +1,9 @@
+# Blank Issues stay on: the app's feedback button opens a new Issue with the app version filled in.
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/inomsystemscorp/HESMO-App-demo/security/policy
+    about: Do not open a public Issue. Read how to write to us privately.
+  - name: Tester programme rules
+    url: https://github.com/inomsystemscorp/HESMO-App-demo/blob/main/RULES.md
+    about: Hesmo Founding Testers.

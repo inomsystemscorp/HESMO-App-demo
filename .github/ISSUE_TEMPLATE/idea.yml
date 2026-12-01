@@ -1,0 +1,34 @@
+name: Idea or improvement
+description: Suggest how the app could be better
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public.** Never attach a Hesmo backup file, and never post a backup password. Remove personal information from screenshots, screen recordings and text.
+
+        One idea per Issue. An accepted idea does not have to be built. See the rules on [your ideas](https://github.com/inomsystemscorp/HESMO-App-demo/blob/main/RULES.md#10-your-ideas).
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would it solve?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Optional.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I attached no backup file and no password, and removed personal information.
+          required: true

@@ -1,0 +1,44 @@
+name: Confirm someone else's bug
+description: You saw a reported bug on another device and have useful new information
+title: "[Confirm] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public.** Never attach a Hesmo backup file, and never post a backup password. Remove personal information from screenshots, screen recordings and text.
+
+        A confirmation is useful when it adds new information, such as another device, another Android version or clearer steps.
+  - type: input
+    id: original
+    attributes:
+      label: Link to the original Issue
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: See Settings → About.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Your device model and Android version
+    validations:
+      required: true
+  - type: textarea
+    id: new-information
+    attributes:
+      label: What did you see, and what is new?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I reproduced this problem myself on another device.
+          required: true
+        - label: I attached no backup file and no password, and removed personal information.
+          required: true
