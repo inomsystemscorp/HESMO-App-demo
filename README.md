@@ -12,7 +12,7 @@ Android 8.0 or later.
 
 ## Install
 
-The demo is not on Google Play. You install the APK file from the releases here.
+The demo is in a closed test on Google Play and is not publicly listed there. To join the test, see [Hesmo Founding Testers](https://inomsystems.com/testers). You can also install the APK file from the releases here.
 
 1. Open the [latest release](https://github.com/inomsystemscorp/HESMO-App-demo/releases/latest) and download the APK file.
 2. Open the file on your Android device.
@@ -23,7 +23,9 @@ The demo is not on Google Play. You install the APK file from the releases here.
 
 Each version and what changed in it is listed on the [releases page](https://github.com/inomsystemscorp/HESMO-App-demo/releases).
 
-The app can check for updates in **Settings → Updates**. It checks when you ask it to, or when the app opens if you turn that option on. The option is off by default.
+The version from Google Play has no **Updates** section, because Google Play installs updates. To update it by hand, open the app's page in the Play Store and tap **Update** when it appears.
+
+The version from GitHub can check for updates in **Settings → Updates**. It checks when you ask it to, or when the app opens if you turn that option on. The option is off by default.
 
 ## Feedback
 
